@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8E1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="32dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🧪 DILUIÇÃO"
+            android:textSize="28sp"
+            android:textColor="#E65100"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="C1 × V1 = C2 × V2"
+            android:textSize="14sp"
+            android:textColor="#BF360C"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Digite 0 na incógnita a calcular"
+            android:textSize="12sp"
+            android:textColor="#FF8A65"
+            android:layout_marginBottom="32dp"/>
+
+        <EditText
+            android:id="@+id/etC1"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="C1 - Concentração inicial (mol/L)"
+            android:inputType="numberDecimal"
+            android:textColor="#3E2723"
+            android:textColorHint="#BCAAA4"
+            android:background="@drawable/input_bg_light"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/etV1"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="V1 - Volume inicial (L)"
+            android:inputType="numberDecimal"
+            android:textColor="#3E2723"
+            android:textColorHint="#BCAAA4"
+            android:background="@drawable/input_bg_light"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/etC2"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="C2 - Concentração final (mol/L)"
+            android:inputType="numberDecimal"
+            android:textColor="#3E2723"
+            android:textColorHint="#BCAAA4"
+            android:background="@drawable/input_bg_light"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/etV2"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="V2 - Volume final (L)"
+            android:inputType="numberDecimal"
+            android:textColor="#3E2723"
+            android:textColorHint="#BCAAA4"
+            android:background="@drawable/input_bg_light"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:layout_marginBottom="32dp"/>
+
+        <Button
+            android:id="@+id/btnCalcular"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="CALCULAR"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#E65100"
+            android:layout_marginBottom="32dp"/>
+
+        <TextView
+            android:id="@+id/tvResultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="22sp"
+            android:textColor="#E65100"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="20dp"/>
+
+    </LinearLayout>
+</ScrollView>

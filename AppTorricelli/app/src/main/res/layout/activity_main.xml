@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F5F5F5">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="32dp">
+
+        <TextView
+            android:id="@+id/tvTitulo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Equação de Torricelli"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:gravity="center"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/tvFormula"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="v² = v₀² + 2 · a · Δs"
+            android:textSize="18sp"
+            android:textColor="#3949AB"
+            android:gravity="center"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/tvTitulo"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/labelV0"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Velocidade Inicial (v₀) em m/s:"
+            android:textSize="14sp"
+            android:textColor="#424242"
+            android:textStyle="bold"
+            android:layout_marginTop="36dp"
+            app:layout_constraintTop_toBottomOf="@id/tvFormula"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <EditText
+            android:id="@+id/etV0"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Ex: 10.0"
+            android:inputType="numberDecimal|numberSigned"
+            android:layout_marginTop="4dp"
+            app:layout_constraintTop_toBottomOf="@id/labelV0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/labelA"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Aceleração (a) em m/s²:"
+            android:textSize="14sp"
+            android:textColor="#424242"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            app:layout_constraintTop_toBottomOf="@id/etV0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <EditText
+            android:id="@+id/etA"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Ex: -5.0"
+            android:inputType="numberDecimal|numberSigned"
+            android:layout_marginTop="4dp"
+            app:layout_constraintTop_toBottomOf="@id/labelA"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/labelDs"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Deslocamento (Δs) em m:"
+            android:textSize="14sp"
+            android:textColor="#424242"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            app:layout_constraintTop_toBottomOf="@id/etA"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <EditText
+            android:id="@+id/etDs"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Ex: 100.0"
+            android:inputType="numberDecimal|numberSigned"
+            android:layout_marginTop="4dp"
+            app:layout_constraintTop_toBottomOf="@id/labelDs"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <Button
+            android:id="@+id/btnCalcular"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="CALCULAR"
+            android:textSize="16sp"
+            android:layout_marginTop="28dp"
+            app:layout_constraintTop_toBottomOf="@id/etDs"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/tvResultado"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginTop="28dp"
+            app:layout_constraintTop_toBottomOf="@id/btnCalcular"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

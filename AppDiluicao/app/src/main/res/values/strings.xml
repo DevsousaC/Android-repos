@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">App Diluição</string>
+    <string name="titulo">Fórmula da Diluição</string>
+    <string name="formula">C₁ × V₁ = C₂ × V₂</string>
+    <string name="label_c1">C₁ — Concentração Inicial</string>
+    <string name="label_v1">V₁ — Volume Inicial (mL)</string>
+    <string name="label_c2">C₂ — Concentração Final</string>
+    <string name="hint_concentracao">Ex: 2.5</string>
+    <string name="hint_volume">Ex: 100.0</string>
+    <string name="btn_calcular">Calcular V₂</string>
+    <string name="resultado_label">Volume Final (V₂)</string>
+    <string name="erro_campos_vazios">Preencha todos os campos.</string>
+    <string name="erro_c2_zero">C₂ não pode ser zero.</string>
+    <string name="erro_valores_negativos">Os valores devem ser positivos.</string>
+</resources>

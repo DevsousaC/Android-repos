@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Paralelepípedo</string>
+    <string name="hint_lado_a">Lado A</string>
+    <string name="hint_lado_b">Lado B</string>
+    <string name="hint_lado_c">Lado C</string>
+    <string name="btn_calcular">Calcular Volume</string>
+    <string name="resultado_padrao">Volume: —</string>
+</resources>

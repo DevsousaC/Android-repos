@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1565C0</color>
+    <color name="primaryDark">#003c8f</color>
+    <color name="background">#EEF2FF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="editTextBackground">#F3F6FF</color>
+    <color name="editTextStroke">#BBCBF0</color>
+    <color name="resultBackground">#E3F2FD</color>
+    <color name="textSecondary">#546E7A</color>
+</resources>
